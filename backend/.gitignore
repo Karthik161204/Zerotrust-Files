@@ -1,0 +1,5 @@
+node_modules
+.env
+.dev-storage
+.mongo-data
+.mongo-log.txt
